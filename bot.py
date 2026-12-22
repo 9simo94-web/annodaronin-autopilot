@@ -39,7 +39,7 @@ BRANCH = os.environ.get("GITHUB_REF_NAME", "main")
 ROME = ZoneInfo("Europe/Rome")
 PAGE_ID = os.environ.get("FB_PAGE_ID", "61597810264713")
 DRY = os.environ.get("DRY_RUN") == "1"
-GEMINI_MODELS = [m for m in [os.environ.get("GEMINI_MODEL"), "gemini-flash-latest", "gemini-flash-lite-latest", "gemini-2.5-flash"] if m]
+GEMINI_MODELS = [m for m in [os.environ.get("GEMINI_MODEL"), "gemini-3.5-flash-lite", "gemini-flash-latest", "gemini-flash-lite-latest"] if m]
 SLOTS = {"story_am": (8, 30), "reel": (12, 30), "carousel": (19, 0), "story_pm": (21, 30)}
 IG = "https://graph.facebook.com/v21.0"
 
@@ -159,15 +159,17 @@ def gemini(prompt, fallback):
     if not key:
         log("GEMINI_API_KEY assente: uso testi di riserva")
         return dict(fallback)
-    last = None
-    for model in GEMINI_MODELS:
-        for attempt in range(2):
+    last, dead = None, set()
+    for rnd in range(3):  # free tier often answers 503 "high demand": go round the models a few times
+        for model in GEMINI_MODELS:
+            if model in dead:
+                continue
             try:
                 r = requests.post(
                     f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}",
                     json={"contents": [{"parts": [{"text": prompt}]}],
                           "generationConfig": {"responseMimeType": "application/json", "temperature": 0.9}},
-                    timeout=120)
+                    timeout=60)
                 if r.status_code == 200:
                     txt = r.json()["candidates"][0]["content"]["parts"][0]["text"]
                     txt = re.sub(r"^```(json)?|```$", "", txt.strip()).strip()
@@ -176,14 +178,15 @@ def gemini(prompt, fallback):
                         data = data[0]
                     log("Testi da", model)
                     return data
-                last = f"{model}: {r.status_code} {r.text[:200]}"
+                last = f"{model}: {r.status_code} {r.text[:160]}"
+                if r.status_code in (400, 403, 404):
+                    dead.add(model)
             except Exception as e:  # network / JSON
-                last = f"{model}: {e}"
-            log("Gemini:", last)
-            if last and (" 404 " in last or " 400 " in last):
-                break
-            time.sleep(15 * (attempt + 1))
-    log("Gemini non disponibile, uso testi di riserva:", last)
+                last = f"{model}: {str(e)[:160]}"
+            log("Gemini:", last.replace("\n", " "))
+            time.sleep(5)
+        time.sleep(30 * (rnd + 1))
+    log("Gemini non disponibile, uso testi di riserva")
     return dict(fallback)
 
 
