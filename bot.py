@@ -221,7 +221,8 @@ def build_carousel(state, folder):
     p = os.path.join(folder, f"s{total}.jpg")
     R.cta_slide(B, c.get("closing", ""), p, total - 1, total)
     files.append(p)
-    cap = caption(f"Giorno {n}/365 — {c.get('caption_hook', c.get('hook', ''))}", c.get("caption_body", ""),
+    ch = re.sub(r"^\s*giorno\s*\d+\s*(/\s*365)?\s*[.:,—-]*\s*", "", c.get("caption_hook", c.get("hook", "")), flags=re.I)
+    cap = caption(f"Giorno {n}/365 — {ch}", c.get("caption_body", ""),
                   c.get("question", ""), state)
     meta = {"topic": topic, "day": n, "hook": c.get("hook"), "images": [a, b], "story_quote": c.get("story_quote")}
     return files, cap, meta

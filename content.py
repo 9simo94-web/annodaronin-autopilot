@@ -51,7 +51,7 @@ Restituisci SOLO un JSON con questa struttura:
  "sub": "sottotitolo prima slide, max 80 caratteri",
  "points": [ {{"title": "max 45 caratteri", "body": "max 220 caratteri, concreto e pratico"}} ],  // da 4 a 5 punti
  "closing": "frase finale potente, max 110 caratteri, da mettere sopra la CTA",
- "caption_hook": "prima riga della didascalia, max 110 caratteri, deve fermare lo scroll",
+ "caption_hook": "prima riga della didascalia, max 110 caratteri, deve fermare lo scroll (NON scrivere il numero del giorno, lo aggiungo io)",
  "caption_body": "3-5 righe brevi di valore (max 450 caratteri totali), puoi usare 1-2 emoji sobrie",
  "question": "una domanda per far commentare i lettori, max 120 caratteri",
  "story_quote": "frase breve per una storia, max 100 caratteri"
