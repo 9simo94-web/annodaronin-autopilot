@@ -1,1 +1,27 @@
-{}
+{
+ "topics_used": [
+  "eliminare una cattiva abitudine"
+ ],
+ "recent": [
+  "Ciò che ti frena non è la mancanza di soldi"
+ ],
+ "img_used": {
+  "03_rain_walk.jpg": 1797936354.0927985,
+  "05_mountain_ridge.jpg": 1797936354.0928452
+ },
+ "tag_i": 1,
+ "series_day": 1,
+ "start": "2026-12-22",
+ "done": {
+  "carousel": "2026-12-22"
+ },
+ "history": [
+  {
+   "at": "2026-12-22T11:46+01:00",
+   "slot": "carousel",
+   "id": "17871137940679171",
+   "link": "https://www.instagram.com/p/DhP3vuDDt49/",
+   "topic": "eliminare una cattiva abitudine"
+  }
+ ]
+}
