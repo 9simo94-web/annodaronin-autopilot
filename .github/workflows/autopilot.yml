@@ -1,0 +1,58 @@
+name: Anno da Ronin autopilot
+on:
+  schedule:
+    # Orari in UTC. Ogni slot ha due cron (ora solare / ora legale): il bot tiene solo quello giusto per l'Italia.
+    - cron: "30 7 * * *"    # storia mattina 08:30 (inverno)
+    - cron: "30 6 * * *"    # storia mattina 08:30 (estate)
+    - cron: "30 11 * * 1,3,5"  # reel 12:30 lun/mer/ven (inverno)
+    - cron: "30 10 * * 1,3,5"  # reel 12:30 lun/mer/ven (estate)
+    - cron: "0 18 * * *"    # carosello 19:00 (inverno)
+    - cron: "0 17 * * *"    # carosello 19:00 (estate)
+    - cron: "30 20 * * *"   # storia sera 21:30 (inverno)
+    - cron: "30 19 * * *"   # storia sera 21:30 (estate)
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "Cosa pubblicare"
+        type: choice
+        options: [carousel, story_am, story_pm, reel]
+        default: carousel
+      dry_run:
+        description: "Solo genera (non pubblica), scarica l'anteprima dagli artifact"
+        type: boolean
+        default: true
+permissions:
+  contents: write
+concurrency:
+  group: autopilot
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -q -r requirements.txt
+      - name: ffmpeg
+        run: which ffmpeg || (sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg)
+      - name: Autopilot
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          IG_USER_ID: ${{ secrets.IG_USER_ID }}
+          GH_PAT: ${{ secrets.GH_PAT }}
+          MODE: ${{ github.event_name == 'workflow_dispatch' && inputs.mode || 'auto' }}
+          SCHEDULE: ${{ github.event.schedule }}
+          DRY_RUN: ${{ inputs.dry_run && '1' || '0' }}
+        run: python bot.py
+      - name: Anteprima
+        if: ${{ always() && inputs.dry_run }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: anteprima
+          path: out/
