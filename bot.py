@@ -300,7 +300,7 @@ def ig_user():
     except Exception as e:
         log("Non e' un token Instagram Login:", str(e)[:160])
     IG = "https://graph.facebook.com/v21.0"
-    uid = os.environ.get("IG_USER_ID")
+    uid = os.environ.get("IG_USER_ID") or "17841411677346131"
     if not uid:
         uid = ig("GET", PAGE_ID, fields="instagram_business_account")["instagram_business_account"]["id"]
     log("API Facebook Graph, account", ig("GET", uid, fields="username").get("username"))
