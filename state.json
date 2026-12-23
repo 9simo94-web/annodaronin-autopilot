@@ -1,19 +1,23 @@
 {
  "topics_used": [
-  "eliminare una cattiva abitudine"
+  "eliminare una cattiva abitudine",
+  "il fondo di emergenza"
  ],
  "recent": [
-  "Ciò che ti frena non è la mancanza di soldi"
+  "Ciò che ti frena non è la mancanza di soldi",
+  "Il vero guerriero non teme la battaglia, ma rispetta l'inverno. Il fondo di emergenza è la tua armatura."
  ],
  "img_used": {
   "03_rain_walk.jpg": 1797936354.0927985,
-  "05_mountain_ridge.jpg": 1797936354.0928452
+  "05_mountain_ridge.jpg": 1797936354.0928452,
+  "02_meditation_lake.jpg": 1798014542.0596616
  },
  "tag_i": 1,
  "series_day": 1,
  "start": "2026-12-22",
  "done": {
-  "carousel": "2026-12-22"
+  "carousel": "2026-12-22",
+  "story_am": "2026-12-23"
  },
  "history": [
   {
@@ -22,6 +26,13 @@
    "id": "17871137940679171",
    "link": "https://www.instagram.com/p/DhP3vuDDt49/",
    "topic": "eliminare una cattiva abitudine"
+  },
+  {
+   "at": "2026-12-23T09:29+01:00",
+   "slot": "story_am",
+   "id": "18515636509096629",
+   "link": "https://www.instagram.com/stories/annodaronin/4058362617772216287",
+   "topic": "il fondo di emergenza"
   }
  ]
 }
