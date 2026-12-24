@@ -2,26 +2,29 @@
  "topics_used": [
   "eliminare una cattiva abitudine",
   "il fondo di emergenza",
-  "investire in te stesso prima di tutto"
+  "investire in te stesso prima di tutto",
+  "svegliarsi presto senza odiarlo"
  ],
  "recent": [
   "Ciò che ti frena non è la mancanza di soldi",
   "Il vero guerriero non teme la battaglia, ma rispetta l'inverno. Il fondo di emergenza è la tua armatura.",
-  "La tua risorsa più sottovalutata"
+  "La tua risorsa più sottovalutata",
+  "Il silenzio dell'alba non è una condanna, ma il primo territorio da conquistare prima che il mondo si svegli."
  ],
  "img_used": {
   "03_rain_walk.jpg": 1797936354.0927985,
   "05_mountain_ridge.jpg": 1797936354.0928452,
   "02_meditation_lake.jpg": 1798014542.0596616,
   "08_stairs_torii.jpg": 1798051182.2860763,
-  "06_coins_scale.jpg": 1798051182.286118
+  "06_coins_scale.jpg": 1798051182.286118,
+  "11_snow_walk.jpg": 1798101036.3220494
  },
  "tag_i": 2,
  "series_day": 2,
  "start": "2026-12-22",
  "done": {
   "carousel": "2026-12-23",
-  "story_am": "2026-12-23"
+  "story_am": "2026-12-24"
  },
  "history": [
   {
@@ -44,6 +47,13 @@
    "id": "17878067958692127",
    "link": "https://www.instagram.com/p/DhTSxBaCT3m/",
    "topic": "investire in te stesso prima di tutto"
+  },
+  {
+   "at": "2026-12-24T09:30+01:00",
+   "slot": "story_am",
+   "id": "18153464344564565",
+   "link": "https://www.instagram.com/stories/annodaronin/4059088191210204051",
+   "topic": "svegliarsi presto senza odiarlo"
   }
  ]
 }
