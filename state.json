@@ -5,7 +5,8 @@
   "investire in te stesso prima di tutto",
   "svegliarsi presto senza odiarlo",
   "tenere un diario ogni giorno",
-  "le abitudini dei vincitori silenziosi"
+  "le abitudini dei vincitori silenziosi",
+  "il silenzio come arma"
  ],
  "recent": [
   "Ciò che ti frena non è la mancanza di soldi",
@@ -13,7 +14,8 @@
   "La tua risorsa più sottovalutata",
   "Il silenzio dell'alba non è una condanna, ma il primo territorio da conquistare prima che il mondo si svegli.",
   "Scrivi per capire, non per ricordare",
-  "Chi vince davvero non fa rumore. Costruisce nel buio e lascia che siano i risultati a parlare."
+  "Chi vince davvero non fa rumore. Costruisce nel buio e lascia che siano i risultati a parlare.",
+  "Parla poco. Agisci in silenzio. Lascia che il tuo impero cresca nell'ombra."
  ],
  "img_used": {
   "03_rain_walk.jpg": 1797936354.0927985,
@@ -24,14 +26,16 @@
   "11_snow_walk.jpg": 1798101036.3220494,
   "09_campfire_sharpen.jpg": 1798137075.984991,
   "01_dawn_kata.jpg": 1798137075.9850166,
-  "10_waterfall.jpg": 1798187192.0467339
+  "10_waterfall.jpg": 1798187192.0467339,
+  "15_sea_cliff.jpg": 1798199958.785971
  },
- "tag_i": 3,
+ "tag_i": 4,
  "series_day": 3,
  "start": "2026-12-22",
  "done": {
   "carousel": "2026-12-24",
-  "story_am": "2026-12-25"
+  "story_am": "2026-12-25",
+  "reel": "2026-12-25"
  },
  "history": [
   {
@@ -75,6 +79,13 @@
    "id": "18029653769958908",
    "link": "https://www.instagram.com/stories/annodaronin/4059810913510873401",
    "topic": "le abitudini dei vincitori silenziosi"
+  },
+  {
+   "at": "2026-12-25T13:00+01:00",
+   "slot": "reel",
+   "id": "18110562542200156",
+   "link": "https://www.instagram.com/reel/DhXugdiIeY1/",
+   "topic": "il silenzio come arma"
   }
  ]
 }
