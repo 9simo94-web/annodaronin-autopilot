@@ -2,7 +2,7 @@
 
 Runs on GitHub Actions cron. Each run handles ONE slot, in Italy time (Europe/Rome, DST-safe):
   story_am  08:30  quote story                     (from day 1)
-  reel      12:30  Mon/Wed/Fri, 10 s Ken Burns reel (from day 8 = week 2)
+  reel      12:30  daily, 10 s Ken Burns reel (from day 1, growth)
   carousel  19:00  "Giorno X/365" carousel 6-7 slides (from day 1)
   story_pm  21:30  question/poll-style story        (from day 15 = week 3)
 Warm-up days are counted from the first real publish (state.json "start").
@@ -105,7 +105,7 @@ def allowed(slot, state):
     if slot in ("carousel", "story_am"):
         return True
     if slot == "reel":
-        return day >= 8 and datetime.now(ROME).weekday() in (0, 2, 4)
+        return day >= 1  # reel ogni giorno: e' il formato che porta follower nuovi
     if slot == "story_pm":
         return day >= 15
     return False
@@ -149,7 +149,7 @@ def hashtags(state):
     i = state.get("tag_i", 0)
     state["tag_i"] = i + 1
     rnd = random.Random(i)
-    tags = rnd.sample(C.HASHTAGS_CORE, 3) + rnd.sample(C.HASHTAGS_POOL, 5)
+    tags = rnd.sample(C.HASHTAGS_CORE, 2) + rnd.sample(C.HASHTAGS_POOL, 3)
     return " ".join(tags)
 
 

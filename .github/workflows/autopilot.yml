@@ -4,8 +4,8 @@ on:
     # Orari in UTC. Ogni slot ha due cron (ora solare / ora legale): il bot tiene solo quello giusto per l'Italia.
     - cron: "30 7 * * *"    # storia mattina 08:30 (inverno)
     - cron: "30 6 * * *"    # storia mattina 08:30 (estate)
-    - cron: "30 11 * * 1,3,5"  # reel 12:30 lun/mer/ven (inverno)
-    - cron: "30 10 * * 1,3,5"  # reel 12:30 lun/mer/ven (estate)
+    - cron: "30 11 * * *"  # reel 12:30 ogni giorno (inverno)
+    - cron: "30 10 * * *"  # reel 12:30 ogni giorno (estate)
     - cron: "0 18 * * *"    # carosello 19:00 (inverno)
     - cron: "0 17 * * *"    # carosello 19:00 (estate)
     - cron: "30 20 * * *"   # storia sera 21:30 (inverno)
