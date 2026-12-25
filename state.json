@@ -6,7 +6,8 @@
   "svegliarsi presto senza odiarlo",
   "tenere un diario ogni giorno",
   "le abitudini dei vincitori silenziosi",
-  "il silenzio come arma"
+  "il silenzio come arma",
+  "guadagnare tempo prima che soldi"
  ],
  "recent": [
   "Ciò che ti frena non è la mancanza di soldi",
@@ -15,7 +16,8 @@
   "Il silenzio dell'alba non è una condanna, ma il primo territorio da conquistare prima che il mondo si svegli.",
   "Scrivi per capire, non per ricordare",
   "Chi vince davvero non fa rumore. Costruisce nel buio e lascia che siano i risultati a parlare.",
-  "Parla poco. Agisci in silenzio. Lascia che il tuo impero cresca nell'ombra."
+  "Parla poco. Agisci in silenzio. Lascia che il tuo impero cresca nell'ombra.",
+  "Compri il tuo tempo o lo regali?"
  ],
  "img_used": {
   "03_rain_walk.jpg": 1797936354.0927985,
@@ -27,13 +29,15 @@
   "09_campfire_sharpen.jpg": 1798137075.984991,
   "01_dawn_kata.jpg": 1798137075.9850166,
   "10_waterfall.jpg": 1798187192.0467339,
-  "15_sea_cliff.jpg": 1798199958.785971
+  "15_sea_cliff.jpg": 1798199958.785971,
+  "14_dojo_pushups.jpg": 1798223596.0523381,
+  "07_city_night.jpg": 1798223596.0523882
  },
- "tag_i": 4,
- "series_day": 3,
+ "tag_i": 5,
+ "series_day": 4,
  "start": "2026-12-22",
  "done": {
-  "carousel": "2026-12-24",
+  "carousel": "2026-12-25",
   "story_am": "2026-12-25",
   "reel": "2026-12-25"
  },
@@ -86,6 +90,13 @@
    "id": "18110562542200156",
    "link": "https://www.instagram.com/reel/DhXugdiIeY1/",
    "topic": "il silenzio come arma"
+  },
+  {
+   "at": "2026-12-25T19:34+01:00",
+   "slot": "carousel",
+   "id": "18158684686533295",
+   "link": "https://www.instagram.com/p/DhYbng9EX9_/",
+   "topic": "guadagnare tempo prima che soldi"
   }
  ]
 }
