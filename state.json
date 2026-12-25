@@ -4,14 +4,16 @@
   "il fondo di emergenza",
   "investire in te stesso prima di tutto",
   "svegliarsi presto senza odiarlo",
-  "tenere un diario ogni giorno"
+  "tenere un diario ogni giorno",
+  "le abitudini dei vincitori silenziosi"
  ],
  "recent": [
   "Ciò che ti frena non è la mancanza di soldi",
   "Il vero guerriero non teme la battaglia, ma rispetta l'inverno. Il fondo di emergenza è la tua armatura.",
   "La tua risorsa più sottovalutata",
   "Il silenzio dell'alba non è una condanna, ma il primo territorio da conquistare prima che il mondo si svegli.",
-  "Scrivi per capire, non per ricordare"
+  "Scrivi per capire, non per ricordare",
+  "Chi vince davvero non fa rumore. Costruisce nel buio e lascia che siano i risultati a parlare."
  ],
  "img_used": {
   "03_rain_walk.jpg": 1797936354.0927985,
@@ -21,14 +23,15 @@
   "06_coins_scale.jpg": 1798051182.286118,
   "11_snow_walk.jpg": 1798101036.3220494,
   "09_campfire_sharpen.jpg": 1798137075.984991,
-  "01_dawn_kata.jpg": 1798137075.9850166
+  "01_dawn_kata.jpg": 1798137075.9850166,
+  "10_waterfall.jpg": 1798187192.0467339
  },
  "tag_i": 3,
  "series_day": 3,
  "start": "2026-12-22",
  "done": {
   "carousel": "2026-12-24",
-  "story_am": "2026-12-24"
+  "story_am": "2026-12-25"
  },
  "history": [
   {
@@ -65,6 +68,13 @@
    "id": "17919781761488978",
    "link": "https://www.instagram.com/p/DhV2mRNFR4s/",
    "topic": "tenere un diario ogni giorno"
+  },
+  {
+   "at": "2026-12-25T09:26+01:00",
+   "slot": "story_am",
+   "id": "18029653769958908",
+   "link": "https://www.instagram.com/stories/annodaronin/4059810913510873401",
+   "topic": "le abitudini dei vincitori silenziosi"
   }
  ]
 }
