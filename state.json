@@ -8,7 +8,8 @@
   "le abitudini dei vincitori silenziosi",
   "il silenzio come arma",
   "guadagnare tempo prima che soldi",
-  "gestire la rabbia come un samurai"
+  "gestire la rabbia come un samurai",
+  "imparare una competenza che paga"
  ],
  "recent": [
   "Ciò che ti frena non è la mancanza di soldi",
@@ -19,7 +20,8 @@
   "Chi vince davvero non fa rumore. Costruisce nel buio e lascia che siano i risultati a parlare.",
   "Parla poco. Agisci in silenzio. Lascia che il tuo impero cresca nell'ombra.",
   "Compri il tuo tempo o lo regali?",
-  "La rabbia è un fuoco che brucia la tua stessa fortezza. Impara a spegnerla prima di agire."
+  "La rabbia è un fuoco che brucia la tua stessa fortezza. Impara a spegnerla prima di agire.",
+  "Il mondo premia chi risolve problemi complessi, non chi si limita ad esistere."
  ],
  "img_used": {
   "03_rain_walk.jpg": 1797936354.0927985,
@@ -34,15 +36,16 @@
   "15_sea_cliff.jpg": 1798199958.785971,
   "14_dojo_pushups.jpg": 1798223596.0523381,
   "07_city_night.jpg": 1798223596.0523882,
-  "16_bamboo.jpg": 1798272811.3275468
+  "16_bamboo.jpg": 1798272811.3275468,
+  "19_full_moon.jpg": 1798286146.3585136
  },
- "tag_i": 5,
+ "tag_i": 6,
  "series_day": 4,
  "start": "2026-12-22",
  "done": {
   "carousel": "2026-12-25",
   "story_am": "2026-12-26",
-  "reel": "2026-12-25"
+  "reel": "2026-12-26"
  },
  "history": [
   {
@@ -107,6 +110,13 @@
    "id": "18395832676224897",
    "link": "https://www.instagram.com/stories/annodaronin/4060529140850311613",
    "topic": "gestire la rabbia come un samurai"
+  },
+  {
+   "at": "2026-12-26T12:57+01:00",
+   "slot": "reel",
+   "id": "17960635995312381",
+   "link": "https://www.instagram.com/reel/DhaS9mKgNa1/",
+   "topic": "imparare una competenza che paga"
   }
  ]
 }
