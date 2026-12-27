@@ -11,7 +11,8 @@
   "gestire la rabbia come un samurai",
   "imparare una competenza che paga",
   "non aspettare il momento perfetto",
-  "disciplina vs motivazione"
+  "disciplina vs motivazione",
+  "il dolore della disciplina vs il dolore del rimpianto"
  ],
  "recent": [
   "Ciò che ti frena non è la mancanza di soldi",
@@ -25,7 +26,8 @@
   "La rabbia è un fuoco che brucia la tua stessa fortezza. Impara a spegnerla prima di agire.",
   "Il mondo premia chi risolve problemi complessi, non chi si limita ad esistere.",
   "Il momento perfetto è un'illusione",
-  "La motivazione svanisce quando fa freddo. La disciplina marcia anche nella tempesta."
+  "La motivazione svanisce quando fa freddo. La disciplina marcia anche nella tempesta.",
+  "Scegli il dolore della disciplina oggi, o sopporterai il dolore del rimpianto per sempre."
  ],
  "img_used": {
   "03_rain_walk.jpg": 1797936354.0927985,
@@ -44,15 +46,16 @@
   "19_full_moon.jpg": 1798286146.3585136,
   "13_crossroads.jpg": 1798309696.1090345,
   "04_journal.jpg": 1798309696.1090605,
-  "21_lantern_street.jpg": 1798359246.4303591
+  "21_lantern_street.jpg": 1798359246.4303591,
+  "18_lanterns_pier.jpg": 1798372614.5846066
  },
- "tag_i": 7,
+ "tag_i": 8,
  "series_day": 5,
  "start": "2026-12-22",
  "done": {
   "carousel": "2026-12-26",
   "story_am": "2026-12-27",
-  "reel": "2026-12-26"
+  "reel": "2026-12-27"
  },
  "history": [
   {
@@ -138,6 +141,13 @@
    "id": "18132116599930873",
    "link": "https://www.instagram.com/stories/annodaronin/4061254207239283556",
    "topic": "disciplina vs motivazione"
+  },
+  {
+   "at": "2026-12-27T12:57+01:00",
+   "slot": "reel",
+   "id": "18142381864652066",
+   "link": "https://www.instagram.com/reel/Dhc31GsAZx3/",
+   "topic": "il dolore della disciplina vs il dolore del rimpianto"
   }
  ]
 }
