@@ -14,7 +14,8 @@
   "disciplina vs motivazione",
   "il dolore della disciplina vs il dolore del rimpianto",
   "dormire bene per vincere la giornata",
-  "la promessa a te stesso"
+  "la promessa a te stesso",
+  "l'ego che ti blocca"
  ],
  "recent": [
   "Ciò che ti frena non è la mancanza di soldi",
@@ -31,7 +32,8 @@
   "La motivazione svanisce quando fa freddo. La disciplina marcia anche nella tempesta.",
   "Scegli il dolore della disciplina oggi, o sopporterai il dolore del rimpianto per sempre.",
   "Il sonno non è un lusso, ma la forgia segreta dove si tempra la lucidità del vincitore.",
-  "Mantieni la promessa fatta a te stesso quando eri solo nel buio."
+  "Mantieni la promessa fatta a te stesso quando eri solo nel buio.",
+  "Vuoi sembrare saggio o vuoi diventare padrone del tuo destino?"
  ],
  "img_used": {
   "03_rain_walk.jpg": 1797936354.0927985,
@@ -53,13 +55,15 @@
   "21_lantern_street.jpg": 1798359246.4303591,
   "18_lanterns_pier.jpg": 1798372614.5846066,
   "25_rope_bridge.jpg": 1798447313.8360128,
-  "22_planting_seed.jpg": 1798459787.679742
+  "22_planting_seed.jpg": 1798459787.679742,
+  "27_tameshigiri.jpg": 1798483058.8585835,
+  "23_running_uphill.jpg": 1798483058.8586276
  },
- "tag_i": 9,
- "series_day": 5,
+ "tag_i": 10,
+ "series_day": 6,
  "start": "2026-12-22",
  "done": {
-  "carousel": "2026-12-26",
+  "carousel": "2026-12-28",
   "story_am": "2026-12-28",
   "reel": "2026-12-28"
  },
@@ -168,6 +172,13 @@
    "id": "17926952406542484",
    "link": "https://www.instagram.com/reel/DhfeGIJhCB9/",
    "topic": "la promessa a te stesso"
+  },
+  {
+   "at": "2026-12-28T19:38+01:00",
+   "slot": "carousel",
+   "id": "18144161182728674",
+   "link": "https://www.instagram.com/p/DhgKgjlgIpb/",
+   "topic": "l'ego che ti blocca"
   }
  ]
 }
