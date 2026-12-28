@@ -12,7 +12,8 @@
   "imparare una competenza che paga",
   "non aspettare il momento perfetto",
   "disciplina vs motivazione",
-  "il dolore della disciplina vs il dolore del rimpianto"
+  "il dolore della disciplina vs il dolore del rimpianto",
+  "dormire bene per vincere la giornata"
  ],
  "recent": [
   "Ciò che ti frena non è la mancanza di soldi",
@@ -27,7 +28,8 @@
   "Il mondo premia chi risolve problemi complessi, non chi si limita ad esistere.",
   "Il momento perfetto è un'illusione",
   "La motivazione svanisce quando fa freddo. La disciplina marcia anche nella tempesta.",
-  "Scegli il dolore della disciplina oggi, o sopporterai il dolore del rimpianto per sempre."
+  "Scegli il dolore della disciplina oggi, o sopporterai il dolore del rimpianto per sempre.",
+  "Il sonno non è un lusso, ma la forgia segreta dove si tempra la lucidità del vincitore."
  ],
  "img_used": {
   "03_rain_walk.jpg": 1797936354.0927985,
@@ -47,14 +49,15 @@
   "13_crossroads.jpg": 1798309696.1090345,
   "04_journal.jpg": 1798309696.1090605,
   "21_lantern_street.jpg": 1798359246.4303591,
-  "18_lanterns_pier.jpg": 1798372614.5846066
+  "18_lanterns_pier.jpg": 1798372614.5846066,
+  "25_rope_bridge.jpg": 1798447313.8360128
  },
  "tag_i": 8,
  "series_day": 5,
  "start": "2026-12-22",
  "done": {
   "carousel": "2026-12-26",
-  "story_am": "2026-12-27",
+  "story_am": "2026-12-28",
   "reel": "2026-12-27"
  },
  "history": [
@@ -148,6 +151,13 @@
    "id": "18142381864652066",
    "link": "https://www.instagram.com/reel/Dhc31GsAZx3/",
    "topic": "il dolore della disciplina vs il dolore del rimpianto"
+  },
+  {
+   "at": "2026-12-28T09:42+01:00",
+   "slot": "story_am",
+   "id": "18176173981465107",
+   "link": "https://www.instagram.com/stories/annodaronin/4061992974052563401",
+   "topic": "dormire bene per vincere la giornata"
   }
  ]
 }
