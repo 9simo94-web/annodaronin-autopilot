@@ -17,7 +17,8 @@
   "la promessa a te stesso",
   "l'ego che ti blocca",
   "leggere 10 pagine al giorno",
-  "il confronto con gli altri ti distrugge"
+  "il confronto con gli altri ti distrugge",
+  "il telefono come ladro di tempo"
  ],
  "recent": [
   "Ciò che ti frena non è la mancanza di soldi",
@@ -37,7 +38,8 @@
   "Mantieni la promessa fatta a te stesso quando eri solo nel buio.",
   "Vuoi sembrare saggio o vuoi diventare padrone del tuo destino?",
   "Dieci pagine al giorno forgiano la mente. Chi legge in silenzio conquista il domani.",
-  "Guardare il cammino altrui consuma l'energia necessaria a compiere il tuo."
+  "Guardare il cammino altrui consuma l'energia necessaria a compiere il tuo.",
+  "Il tuo padrone tascabile ti sta rubando la vita."
  ],
  "img_used": {
   "03_rain_walk.jpg": 1797936354.0927985,
@@ -63,13 +65,15 @@
   "27_tameshigiri.jpg": 1798483058.8585835,
   "23_running_uphill.jpg": 1798483058.8586276,
   "28_cave_light.jpg": 1798532944.665224,
-  "20_library_scroll.jpg": 1798545853.3589165
+  "20_library_scroll.jpg": 1798545853.3589165,
+  "12_tea_veranda.jpg": 1798569548.6293337,
+  "30_phone_down.jpg": 1798569548.6293597
  },
- "tag_i": 11,
- "series_day": 6,
+ "tag_i": 12,
+ "series_day": 7,
  "start": "2026-12-22",
  "done": {
-  "carousel": "2026-12-28",
+  "carousel": "2026-12-29",
   "story_am": "2026-12-29",
   "reel": "2026-12-29"
  },
@@ -199,6 +203,13 @@
    "id": "18137652589930352",
    "link": "https://www.instagram.com/reel/DhiCPYuOMhL/",
    "topic": "il confronto con gli altri ti distrugge"
+  },
+  {
+   "at": "2026-12-29T19:39+01:00",
+   "slot": "carousel",
+   "id": "18114521633195983",
+   "link": "https://www.instagram.com/p/DhivdyVjelc/",
+   "topic": "il telefono come ladro di tempo"
   }
  ]
 }
