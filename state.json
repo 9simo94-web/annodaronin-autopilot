@@ -15,7 +15,8 @@
   "il dolore della disciplina vs il dolore del rimpianto",
   "dormire bene per vincere la giornata",
   "la promessa a te stesso",
-  "l'ego che ti blocca"
+  "l'ego che ti blocca",
+  "leggere 10 pagine al giorno"
  ],
  "recent": [
   "Ciò che ti frena non è la mancanza di soldi",
@@ -33,7 +34,8 @@
   "Scegli il dolore della disciplina oggi, o sopporterai il dolore del rimpianto per sempre.",
   "Il sonno non è un lusso, ma la forgia segreta dove si tempra la lucidità del vincitore.",
   "Mantieni la promessa fatta a te stesso quando eri solo nel buio.",
-  "Vuoi sembrare saggio o vuoi diventare padrone del tuo destino?"
+  "Vuoi sembrare saggio o vuoi diventare padrone del tuo destino?",
+  "Dieci pagine al giorno forgiano la mente. Chi legge in silenzio conquista il domani."
  ],
  "img_used": {
   "03_rain_walk.jpg": 1797936354.0927985,
@@ -57,14 +59,15 @@
   "25_rope_bridge.jpg": 1798447313.8360128,
   "22_planting_seed.jpg": 1798459787.679742,
   "27_tameshigiri.jpg": 1798483058.8585835,
-  "23_running_uphill.jpg": 1798483058.8586276
+  "23_running_uphill.jpg": 1798483058.8586276,
+  "28_cave_light.jpg": 1798532944.665224
  },
  "tag_i": 10,
  "series_day": 6,
  "start": "2026-12-22",
  "done": {
   "carousel": "2026-12-28",
-  "story_am": "2026-12-28",
+  "story_am": "2026-12-29",
   "reel": "2026-12-28"
  },
  "history": [
@@ -179,6 +182,13 @@
    "id": "18144161182728674",
    "link": "https://www.instagram.com/p/DhgKgjlgIpb/",
    "topic": "l'ego che ti blocca"
+  },
+  {
+   "at": "2026-12-29T09:29+01:00",
+   "slot": "story_am",
+   "id": "18099457574690296",
+   "link": "https://www.instagram.com/stories/annodaronin/4062711294943274683",
+   "topic": "leggere 10 pagine al giorno"
   }
  ]
 }
