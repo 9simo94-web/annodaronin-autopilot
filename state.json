@@ -19,7 +19,8 @@
   "leggere 10 pagine al giorno",
   "il confronto con gli altri ti distrugge",
   "il telefono come ladro di tempo",
-  "vivere sotto le proprie possibilita"
+  "vivere sotto le proprie possibilita",
+  "pagare prima te stesso"
  ],
  "recent": [
   "Ciò che ti frena non è la mancanza di soldi",
@@ -41,7 +42,8 @@
   "Dieci pagine al giorno forgiano la mente. Chi legge in silenzio conquista il domani.",
   "Guardare il cammino altrui consuma l'energia necessaria a compiere il tuo.",
   "Il tuo padrone tascabile ti sta rubando la vita.",
-  "Vivi sotto le tue possibilità oggi. Sarai padrone del tuo tempo domani."
+  "Vivi sotto le tue possibilità oggi. Sarai padrone del tuo tempo domani.",
+  "Paga prima te stesso: investi nel tuo futuro prima di saziare il mondo."
  ],
  "img_used": {
   "03_rain_walk.jpg": 1798619272.6049235,
@@ -69,15 +71,16 @@
   "28_cave_light.jpg": 1798532944.665224,
   "20_library_scroll.jpg": 1798545853.3589165,
   "12_tea_veranda.jpg": 1798569548.6293337,
-  "30_phone_down.jpg": 1798569548.6293597
+  "30_phone_down.jpg": 1798569548.6293597,
+  "17_firewood.jpg": 1798632069.8331635
  },
- "tag_i": 12,
+ "tag_i": 13,
  "series_day": 7,
  "start": "2026-12-22",
  "done": {
   "carousel": "2026-12-29",
   "story_am": "2026-12-30",
-  "reel": "2026-12-29"
+  "reel": "2026-12-30"
  },
  "history": [
   {
@@ -219,6 +222,13 @@
    "id": "18086884577371273",
    "link": "https://www.instagram.com/stories/annodaronin/4063435471846737869",
    "topic": "vivere sotto le proprie possibilita"
+  },
+  {
+   "at": "2026-12-30T13:02+01:00",
+   "slot": "reel",
+   "id": "18127317496987217",
+   "link": "https://www.instagram.com/reel/DhkmslJhba9/",
+   "topic": "pagare prima te stesso"
   }
  ]
 }
