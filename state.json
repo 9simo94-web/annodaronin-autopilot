@@ -22,7 +22,8 @@
   "vivere sotto le proprie possibilita",
   "pagare prima te stesso",
   "spese invisibili che ti rubano i soldi",
-  "controlla solo cio che puoi"
+  "controlla solo cio che puoi",
+  "finire quello che inizi"
  ],
  "recent": [
   "Ciò che ti frena non è la mancanza di soldi",
@@ -47,11 +48,12 @@
   "Vivi sotto le tue possibilità oggi. Sarai padrone del tuo tempo domani.",
   "Paga prima te stesso: investi nel tuo futuro prima di saziare il mondo.",
   "Ciò che non vedi uscire dal conto è il prezzo della tua futura libertà.",
-  "Il vento non si comanda. Regola le tue vele."
+  "Il vento non si comanda. Regola le tue vele.",
+  "Lasciare le cose a metà è una ferita invisibile"
  ],
  "img_used": {
   "03_rain_walk.jpg": 1798619272.6049235,
-  "05_mountain_ridge.jpg": 1797936354.0928452,
+  "05_mountain_ridge.jpg": 1798742256.1470559,
   "02_meditation_lake.jpg": 1798014542.0596616,
   "08_stairs_torii.jpg": 1798705583.794934,
   "06_coins_scale.jpg": 1798051182.286118,
@@ -77,13 +79,14 @@
   "12_tea_veranda.jpg": 1798569548.6293337,
   "30_phone_down.jpg": 1798569548.6293597,
   "17_firewood.jpg": 1798632069.8331635,
-  "29_boat_river.jpg": 1798718524.8819888
+  "29_boat_river.jpg": 1798718524.8819888,
+  "26_cherry_blossom.jpg": 1798742256.1470878
  },
- "tag_i": 14,
- "series_day": 7,
+ "tag_i": 15,
+ "series_day": 8,
  "start": "2026-12-22",
  "done": {
-  "carousel": "2026-12-29",
+  "carousel": "2026-12-31",
   "story_am": "2026-12-31",
   "reel": "2026-12-31"
  },
@@ -248,6 +251,13 @@
    "id": "18430272142154162",
    "link": "https://www.instagram.com/reel/DhnLsAlgq93/",
    "topic": "controlla solo cio che puoi"
+  },
+  {
+   "at": "2026-12-31T19:38+01:00",
+   "slot": "carousel",
+   "id": "18105652577413002",
+   "link": "https://www.instagram.com/p/Dhn44VIHdms/",
+   "topic": "finire quello che inizi"
   }
  ]
 }
