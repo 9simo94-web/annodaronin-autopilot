@@ -21,7 +21,8 @@
   "il telefono come ladro di tempo",
   "vivere sotto le proprie possibilita",
   "pagare prima te stesso",
-  "spese invisibili che ti rubano i soldi"
+  "spese invisibili che ti rubano i soldi",
+  "controlla solo cio che puoi"
  ],
  "recent": [
   "Ciò che ti frena non è la mancanza di soldi",
@@ -45,7 +46,8 @@
   "Il tuo padrone tascabile ti sta rubando la vita.",
   "Vivi sotto le tue possibilità oggi. Sarai padrone del tuo tempo domani.",
   "Paga prima te stesso: investi nel tuo futuro prima di saziare il mondo.",
-  "Ciò che non vedi uscire dal conto è il prezzo della tua futura libertà."
+  "Ciò che non vedi uscire dal conto è il prezzo della tua futura libertà.",
+  "Il vento non si comanda. Regola le tue vele."
  ],
  "img_used": {
   "03_rain_walk.jpg": 1798619272.6049235,
@@ -74,15 +76,16 @@
   "20_library_scroll.jpg": 1798545853.3589165,
   "12_tea_veranda.jpg": 1798569548.6293337,
   "30_phone_down.jpg": 1798569548.6293597,
-  "17_firewood.jpg": 1798632069.8331635
+  "17_firewood.jpg": 1798632069.8331635,
+  "29_boat_river.jpg": 1798718524.8819888
  },
- "tag_i": 13,
+ "tag_i": 14,
  "series_day": 7,
  "start": "2026-12-22",
  "done": {
   "carousel": "2026-12-29",
   "story_am": "2026-12-31",
-  "reel": "2026-12-30"
+  "reel": "2026-12-31"
  },
  "history": [
   {
@@ -238,6 +241,13 @@
    "id": "18100013999497556",
    "link": "https://www.instagram.com/stories/annodaronin/4064159492610018521",
    "topic": "spese invisibili che ti rubano i soldi"
+  },
+  {
+   "at": "2026-12-31T13:03+01:00",
+   "slot": "reel",
+   "id": "18430272142154162",
+   "link": "https://www.instagram.com/reel/DhnLsAlgq93/",
+   "topic": "controlla solo cio che puoi"
   }
  ]
 }
