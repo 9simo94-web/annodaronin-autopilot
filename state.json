@@ -20,7 +20,8 @@
   "il confronto con gli altri ti distrugge",
   "il telefono come ladro di tempo",
   "vivere sotto le proprie possibilita",
-  "pagare prima te stesso"
+  "pagare prima te stesso",
+  "spese invisibili che ti rubano i soldi"
  ],
  "recent": [
   "Ciò che ti frena non è la mancanza di soldi",
@@ -43,13 +44,14 @@
   "Guardare il cammino altrui consuma l'energia necessaria a compiere il tuo.",
   "Il tuo padrone tascabile ti sta rubando la vita.",
   "Vivi sotto le tue possibilità oggi. Sarai padrone del tuo tempo domani.",
-  "Paga prima te stesso: investi nel tuo futuro prima di saziare il mondo."
+  "Paga prima te stesso: investi nel tuo futuro prima di saziare il mondo.",
+  "Ciò che non vedi uscire dal conto è il prezzo della tua futura libertà."
  ],
  "img_used": {
   "03_rain_walk.jpg": 1798619272.6049235,
   "05_mountain_ridge.jpg": 1797936354.0928452,
   "02_meditation_lake.jpg": 1798014542.0596616,
-  "08_stairs_torii.jpg": 1798051182.2860763,
+  "08_stairs_torii.jpg": 1798705583.794934,
   "06_coins_scale.jpg": 1798051182.286118,
   "11_snow_walk.jpg": 1798101036.3220494,
   "09_campfire_sharpen.jpg": 1798137075.984991,
@@ -79,7 +81,7 @@
  "start": "2026-12-22",
  "done": {
   "carousel": "2026-12-29",
-  "story_am": "2026-12-30",
+  "story_am": "2026-12-31",
   "reel": "2026-12-30"
  },
  "history": [
@@ -229,6 +231,13 @@
    "id": "18127317496987217",
    "link": "https://www.instagram.com/reel/DhkmslJhba9/",
    "topic": "pagare prima te stesso"
+  },
+  {
+   "at": "2026-12-31T09:26+01:00",
+   "slot": "story_am",
+   "id": "18100013999497556",
+   "link": "https://www.instagram.com/stories/annodaronin/4064159492610018521",
+   "topic": "spese invisibili che ti rubano i soldi"
   }
  ]
 }
