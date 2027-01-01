@@ -25,7 +25,8 @@
   "controlla solo cio che puoi",
   "finire quello che inizi",
   "la dopamina facile e come liberarsene",
-  "la paura come bussola"
+  "la paura come bussola",
+  "risparmiare anche con poco"
  ],
  "recent": [
   "Ciò che ti frena non è la mancanza di soldi",
@@ -53,7 +54,8 @@
   "Il vento non si comanda. Regola le tue vele.",
   "Lasciare le cose a metà è una ferita invisibile",
   "La dopamina facile ti rende schiavo del nulla. Spegni gli stimoli, riprendi il controllo.",
-  "Tremi davanti a quella scelta? Quella è la direzione esatta."
+  "Tremi davanti a quella scelta? Quella è la direzione esatta.",
+  "Risparmiare poco è inutile? Ascolta qui"
  ],
  "img_used": {
   "03_rain_walk.jpg": 1798619272.6049235,
@@ -62,8 +64,8 @@
   "08_stairs_torii.jpg": 1798705583.794934,
   "06_coins_scale.jpg": 1798051182.286118,
   "11_snow_walk.jpg": 1798101036.3220494,
-  "09_campfire_sharpen.jpg": 1798137075.984991,
-  "01_dawn_kata.jpg": 1798137075.9850166,
+  "09_campfire_sharpen.jpg": 1798828302.2407997,
+  "01_dawn_kata.jpg": 1798828302.2407782,
   "10_waterfall.jpg": 1798187192.0467339,
   "15_sea_cliff.jpg": 1798804803.947033,
   "14_dojo_pushups.jpg": 1798223596.0523381,
@@ -86,11 +88,11 @@
   "29_boat_river.jpg": 1798718524.8819888,
   "26_cherry_blossom.jpg": 1798742256.1470878
  },
- "tag_i": 16,
- "series_day": 8,
+ "tag_i": 17,
+ "series_day": 9,
  "start": "2026-12-22",
  "done": {
-  "carousel": "2026-12-31",
+  "carousel": "2027-01-01",
   "story_am": "2027-01-01",
   "reel": "2027-01-01"
  },
@@ -276,6 +278,13 @@
    "id": "18672489625004354",
    "link": "https://www.instagram.com/reel/DhpwL8pOIrn/",
    "topic": "la paura come bussola"
+  },
+  {
+   "at": "2027-01-01T19:32+01:00",
+   "slot": "carousel",
+   "id": "18128613511971429",
+   "link": "https://www.instagram.com/p/DhqdAjMDxRK/",
+   "topic": "risparmiare anche con poco"
   }
  ]
 }
