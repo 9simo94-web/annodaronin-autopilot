@@ -27,7 +27,8 @@
   "la dopamina facile e come liberarsene",
   "la paura come bussola",
   "risparmiare anche con poco",
-  "smettere di comprare per sentirsi meglio"
+  "smettere di comprare per sentirsi meglio",
+  "fare le cose quando non ne hai voglia"
  ],
  "recent": [
   "Ciò che ti frena non è la mancanza di soldi",
@@ -57,7 +58,8 @@
   "La dopamina facile ti rende schiavo del nulla. Spegni gli stimoli, riprendi il controllo.",
   "Tremi davanti a quella scelta? Quella è la direzione esatta.",
   "Risparmiare poco è inutile? Ascolta qui",
-  "Comprare per colmare un vuoto interiore è la catena dorata dello schiavo moderno."
+  "Comprare per colmare un vuoto interiore è la catena dorata dello schiavo moderno.",
+  "Fallo quando non ne hai voglia. È lì che muore il ragazzo e nasce il guerriero."
  ],
  "img_used": {
   "03_rain_walk.jpg": 1798619272.6049235,
@@ -73,7 +75,7 @@
   "14_dojo_pushups.jpg": 1798223596.0523381,
   "07_city_night.jpg": 1798223596.0523882,
   "16_bamboo.jpg": 1798877689.0164957,
-  "19_full_moon.jpg": 1798286146.3585136,
+  "19_full_moon.jpg": 1798890914.6302223,
   "13_crossroads.jpg": 1798309696.1090345,
   "04_journal.jpg": 1798309696.1090605,
   "21_lantern_street.jpg": 1798359246.4303591,
@@ -90,13 +92,13 @@
   "29_boat_river.jpg": 1798718524.8819888,
   "26_cherry_blossom.jpg": 1798742256.1470878
  },
- "tag_i": 17,
+ "tag_i": 18,
  "series_day": 9,
  "start": "2026-12-22",
  "done": {
   "carousel": "2027-01-01",
   "story_am": "2027-01-02",
-  "reel": "2027-01-01"
+  "reel": "2027-01-02"
  },
  "history": [
   {
@@ -294,6 +296,13 @@
    "id": "18122060813603328",
    "link": "https://www.instagram.com/stories/annodaronin/4065603223192196620",
    "topic": "smettere di comprare per sentirsi meglio"
+  },
+  {
+   "at": "2027-01-02T12:56+01:00",
+   "slot": "reel",
+   "id": "18116029367189404",
+   "link": "https://www.instagram.com/reel/DhsUZbvqwpK/",
+   "topic": "fare le cose quando non ne hai voglia"
   }
  ]
 }
