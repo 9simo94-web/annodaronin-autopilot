@@ -26,7 +26,8 @@
   "finire quello che inizi",
   "la dopamina facile e come liberarsene",
   "la paura come bussola",
-  "risparmiare anche con poco"
+  "risparmiare anche con poco",
+  "smettere di comprare per sentirsi meglio"
  ],
  "recent": [
   "Ciò che ti frena non è la mancanza di soldi",
@@ -55,7 +56,8 @@
   "Lasciare le cose a metà è una ferita invisibile",
   "La dopamina facile ti rende schiavo del nulla. Spegni gli stimoli, riprendi il controllo.",
   "Tremi davanti a quella scelta? Quella è la direzione esatta.",
-  "Risparmiare poco è inutile? Ascolta qui"
+  "Risparmiare poco è inutile? Ascolta qui",
+  "Comprare per colmare un vuoto interiore è la catena dorata dello schiavo moderno."
  ],
  "img_used": {
   "03_rain_walk.jpg": 1798619272.6049235,
@@ -70,7 +72,7 @@
   "15_sea_cliff.jpg": 1798804803.947033,
   "14_dojo_pushups.jpg": 1798223596.0523381,
   "07_city_night.jpg": 1798223596.0523882,
-  "16_bamboo.jpg": 1798272811.3275468,
+  "16_bamboo.jpg": 1798877689.0164957,
   "19_full_moon.jpg": 1798286146.3585136,
   "13_crossroads.jpg": 1798309696.1090345,
   "04_journal.jpg": 1798309696.1090605,
@@ -93,7 +95,7 @@
  "start": "2026-12-22",
  "done": {
   "carousel": "2027-01-01",
-  "story_am": "2027-01-01",
+  "story_am": "2027-01-02",
   "reel": "2027-01-01"
  },
  "history": [
@@ -285,6 +287,13 @@
    "id": "18128613511971429",
    "link": "https://www.instagram.com/p/DhqdAjMDxRK/",
    "topic": "risparmiare anche con poco"
+  },
+  {
+   "at": "2027-01-02T09:15+01:00",
+   "slot": "story_am",
+   "id": "18122060813603328",
+   "link": "https://www.instagram.com/stories/annodaronin/4065603223192196620",
+   "topic": "smettere di comprare per sentirsi meglio"
   }
  ]
 }
